@@ -1,0 +1,16 @@
+{
+  "name": "Mind Grooming",
+  "short_name": "Mind Grooming",
+  "description": "Seu espaço pessoal de aprendizagem, pesquisa e organização do conhecimento.",
+  "lang": "pt-BR",
+  "start_url": "./app/",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f5f6ed",
+  "theme_color": "#102914",
+  "icons": [
+    {"src": "./assets/mark-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "./assets/mark-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable"},
+    {"src": "./assets/mark.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}
+  ]
+}

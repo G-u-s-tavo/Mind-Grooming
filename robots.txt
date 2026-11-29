@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+
+# O aplicativo pessoal declara noindex no HTML. Não bloqueie o rastreamento
+# dessa rota, para que os mecanismos de busca possam ler a diretiva.
+
+# Gere o sitemap após definir o domínio público.
+# Sitemap: https://SEU-DOMINIO/sitemap.xml

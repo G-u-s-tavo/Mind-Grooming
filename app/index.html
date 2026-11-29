@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="pt-BR" data-theme="matcha">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex,nofollow,noarchive">
+  <meta name="theme-color" content="#f5f6ed">
+  <meta name="description" content="Seu ambiente pessoal de aprendizagem e organização.">
+  <title>Mind Grooming · Seu espaço de aprendizagem</title>
+  <link rel="icon" href="../assets/mark.svg" type="image/svg+xml">
+  <link rel="manifest" href="../manifest.webmanifest">
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=DM+Serif+Display:ital@0;1&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@20..48,400,0,0&display=block" rel="stylesheet">
+  <link rel="stylesheet" href="./app.css">
+</head>
+<body class="app-body">
+  <a class="skip-link" href="#view">Pular para o conteúdo</a>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar" aria-label="Menu principal">
+      <div class="sidebar-head">
+        <a class="app-brand" href="#/dashboard" data-route="dashboard" aria-label="Mind Grooming, visão geral">
+  <img class="brand-mark" src="../assets/mark.svg" alt="Brand mark" aria-hidden="true">
+  <span>mind <em>grooming</em></span>
+        </a>
+        <button class="icon-button sidebar-close" type="button" data-action="close-sidebar" aria-label="Fechar menu">
+          <span class="material-symbols-rounded" aria-hidden="true">close</span>
+        </button>
+      </div>
+      <div class="sidebar-label">SEU ESPAÇO</div>
+      <nav class="primary-nav" aria-label="Módulos de estudo">
+        <a href="#/dashboard" data-route="dashboard"><span class="material-symbols-rounded nav-icon" aria-hidden="true">home</span><span>Visão geral</span></a>
+        <a href="#/learning" data-route="learning"><span class="material-symbols-rounded nav-icon" aria-hidden="true">auto_awesome</span><span>Learning Studio</span><small>01</small></a>
+        <a href="#/research" data-route="research"><span class="material-symbols-rounded nav-icon" aria-hidden="true">search</span><span>Research Hub</span><small>02</small></a>
+        <a href="#/library" data-route="library"><span class="material-symbols-rounded nav-icon" aria-hidden="true">menu_book</span><span>Scientific Library</span><small>03</small></a>
+        <a href="#/extractor" data-route="extractor"><span class="material-symbols-rounded nav-icon" aria-hidden="true">schema</span><span>Knowledge Extractor</span><small>04</small></a>
+        <a href="#/planner" data-route="planner"><span class="material-symbols-rounded nav-icon" aria-hidden="true">calendar_month</span><span>Study Planner</span><small>05</small></a>
+        <a href="#/memory" data-route="memory"><span class="material-symbols-rounded nav-icon" aria-hidden="true">psychology</span><span>Memory Lab</span><small>06</small></a>
+        <a href="#/analytics" data-route="analytics"><span class="material-symbols-rounded nav-icon" aria-hidden="true">monitoring</span><span>Progress Analytics</span><small>07</small></a>
+      </nav>
+      <div class="sidebar-bottom">
+        <div class="sidebar-label">PREFERÊNCIAS</div>
+        <nav class="sidebar-preferences" aria-label="Preferências e ajuda">
+          <a href="#/settings" data-route="settings"><span class="material-symbols-rounded nav-icon" aria-hidden="true">tune</span><span>Personalizar</span></a>
+          <a href="#/help" data-route="help"><span class="material-symbols-rounded nav-icon" aria-hidden="true">help</span><span>Ajuda & guia</span></a>
+        </nav>
+        <div class="local-status"><span class="status-led"></span><span><b>Local-first</b><small>Seus dados ficam aqui</small></span></div>
+        <a class="back-site" href="../"><span class="material-symbols-rounded nav-icon" aria-hidden="true">open_in_new</span><span>Site institucional</span></a>
+      </div>
+    </aside>
+    <button class="sidebar-backdrop" type="button" data-action="close-sidebar" aria-label="Fechar menu" tabindex="-1" hidden></button>
+    <main class="app-main">
+      <header class="topbar">
+        <button class="icon-button mobile-menu" type="button" data-action="toggle-sidebar" aria-label="Abrir menu principal" aria-controls="sidebar" aria-expanded="false"><span class="material-symbols-rounded" aria-hidden="true">menu</span></button>
+        <div class="breadcrumb"><span>Mind Grooming</span><b>/</b><strong id="breadcrumb-current">Visão geral</strong></div>
+        <div class="topbar-actions">
+          <button class="global-search" data-action="global-search" aria-label="Abrir busca geral"><span>⌕</span><span>Buscar no seu espaço...</span><kbd>⌘ K</kbd></button>
+          <button class="icon-button" data-action="theme-cycle" aria-label="Alternar tema" title="Alternar tema">◐</button>
+          <button class="avatar-button" data-action="profile" aria-label="Editar perfil">G</button>
+        </div>
+      </header>
+      <div class="network-banner" id="network-banner" hidden><span>●</span> Você está offline. Os recursos locais continuam disponíveis; pesquisas externas aguardam conexão.</div>
+      <section id="view" class="view" tabindex="-1" aria-live="polite"></section>
+      <footer class="app-footer"><span>Mind Grooming <b>·</b> seu conhecimento, seu ritmo.</span><span>ARMAZENAMENTO LOCAL <i></i></span></footer>
+    </main>
+  </div>
+  <div id="modal-root"></div><div id="toast-region" class="toast-region" aria-live="polite" aria-atomic="true"></div>
+  <script type="module" src="../src/app.js"></script>
+</body>
+</html>
